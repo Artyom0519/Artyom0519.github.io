@@ -1,0 +1,23 @@
+# ── Netlify deployment config (backup hosting option) ─────────────
+# If you ever switch from GitHub Pages to Netlify, this file is
+# already configured. Just drag the portfolio/ folder to netlify.com
+# or connect your GitHub repo — no other setup needed.
+
+[build]
+  # No build step needed for plain HTML/CSS/JS
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Security headers
+    X-Frame-Options           = "DENY"
+    X-XSS-Protection          = "1; mode=block"
+    X-Content-Type-Options    = "nosniff"
+    Referrer-Policy           = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    # Cache images and CV for 30 days
+    Cache-Control = "public, max-age=2592000"

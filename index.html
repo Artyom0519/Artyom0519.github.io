@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO Meta Tags ── -->
+  <meta name="description" content="Jeyabalan Abinaas – Geospatial Data Analyst, Remote Sensing Researcher & Surveyor based in Sri Lanka. Specializing in InSAR, SAR, GIS, and spatial data analysis." />
+  <meta name="keywords" content="Geospatial, Remote Sensing, InSAR, SAR, GIS, QGIS, ArcGIS, Python, Sri Lanka, Surveying, Cartography, Abinaas" />
+  <meta name="author" content="Jeyabalan Abinaas" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- ── Open Graph (Social Sharing) ── -->
+  <meta property="og:title" content="Jeyabalan Abinaas | Geospatial Data Analyst" />
+  <meta property="og:description" content="Final-year Surveying Sciences student specializing in Remote Sensing, SAR/InSAR analysis, and GIS mapping." />
+  <meta property="og:url" content="https://artyom0519.github.io" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/og-preview.png" />
+
+  <title>Jeyabalan Abinaas | Geospatial Data Analyst</title>
+
+  <!-- ── Google Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ── Font Awesome Icons ── -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- ── Main Stylesheet ── -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>
+        Abinaas
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+        <li>
+          <a href="assets/cv/Abinaas_CV.pdf" class="nav-cv-btn" download>
+            <i class="fas fa-download"></i> CV
+          </a>
+        </li>
+      </ul>
+
+      <!-- Hamburger (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <!-- Canvas particle background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Animated grid overlay -->
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <!-- Status badge -->
+      <div class="status-badge" data-aos>
+        <span class="status-dot"></span>
+        Available for opportunities
+      </div>
+
+      <!-- Name -->
+      <h1 class="hero-name" data-aos>
+        <span class="name-line">Jeyabalan</span>
+        <span class="name-line gradient-text">Abinaas</span>
+      </h1>
+
+      <!-- Typing animation -->
+      <div class="hero-subtitle" data-aos>
+        <span class="subtitle-prefix">I am a </span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+
+      <!-- Tagline -->
+      <p class="hero-tagline" data-aos>
+        Turning satellite data into spatial insights — from InSAR deformation maps
+        to land-cover classifications, one pixel at a time.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta" data-aos>
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-satellite-dish"></i> View My Work
+        </a>
+        <a href="assets/cv/Abinaas_CV.pdf" class="btn btn-outline" download>
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+
+      <!-- Social quick links -->
+      <div class="hero-socials" data-aos>
+        <a href="https://github.com/Artyom0519"        target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/abinaas-jeya-bab522215" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.researchgate.net/profile/YOUR-PROFILE" target="_blank" rel="noopener" aria-label="ResearchGate">
+          <i class="fab fa-researchgate"></i>
+        </a>
+        <a href="mailto:abinaasabi2001@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       ABOUT SECTION
+  ════════════════════════════════════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// about me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Photo -->
+        <div class="about-photo-wrap" data-aos>
+          <div class="about-photo">
+            <img src="assets/images/profile.jpg" alt="Jeyabalan Abinaas"
+                 onload="document.getElementById('photo-fallback').style.display='none'"
+                 onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='flex'" />
+            <div class="photo-fallback" id="photo-fallback" style="display:none">
+              <i class="fas fa-user"></i>
+            </div>
+          </div>
+          <div class="photo-ring photo-ring-1"></div>
+          <div class="photo-ring photo-ring-2"></div>
+
+          <!-- Location badge -->
+          <div class="location-badge">
+            <i class="fas fa-map-marker-alt"></i> Sri Lanka
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content" data-aos>
+          <p class="about-intro">
+            I am a final-year <strong>BSc Surveying Sciences</strong> student at Sabaragamuwa University of Sri Lanka,
+            specializing in <span class="highlight">Remote Sensing</span>. My work sits at the intersection of
+            satellite imagery, spatial data science, and environmental monitoring.
+          </p>
+          <p class="about-body">
+            I am proficient in processing multi-temporal <strong>SAR (Sentinel-1)</strong> and optical imagery
+            to extract meaningful spatial patterns — from urban expansion detection to surface deformation
+            monitoring via <strong>differential InSAR</strong>. I work daily with QGIS, ArcGIS Pro, SNAP, and
+            Google Earth Engine, complemented by Python for scripting and automation.
+          </p>
+          <p class="about-body">
+            My current research investigates <em>reservoir water level-induced deformation</em> at the
+            Mousakelle Reservoir, Sri Lanka — correlating MNDWI-derived water extent with InSAR displacement
+            time-series to build a predictive deformation model.
+          </p>
+
+          <!-- Info pills -->
+          <div class="about-pills">
+            <div class="pill"><i class="fas fa-graduation-cap"></i> GPA 3.60 / 4.00</div>
+            <div class="pill"><i class="fas fa-map"></i> Remote Sensing</div>
+            <div class="pill"><i class="fas fa-globe"></i> English · Sinhala · Tamil</div>
+            <div class="pill"><i class="fas fa-flask"></i> InSAR Research</div>
+          </div>
+
+          <!-- Stats row -->
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">3.60</span>
+              <span class="stat-label">GPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">3</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2026</span>
+              <span class="stat-label">Graduating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       SKILLS SECTION
+  ════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// technical skills</span>
+        <h2 class="section-title">What I Work With</h2>
+      </div>
+
+      <!-- Skill categories grid -->
+      <div class="skills-grid">
+
+        <!-- GIS & Remote Sensing Software -->
+        <div class="skill-category" data-aos>
+          <h3 class="skill-cat-title">
+            <i class="fas fa-layer-group"></i> GIS & RS Software
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>QGIS</span><span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>ArcGIS Pro / ArcMap</span><span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>SNAP (Sentinel Application Platform)</span><span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Google Earth Engine (GEE)</span><span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>ENVI</span><span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SAR & InSAR Analysis -->
+        <div class="skill-category" data-aos>
+          <h3 class="skill-cat-title">
+            <i class="fas fa-satellite"></i> SAR & InSAR Analysis
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Differential InSAR (DInSAR)</span><span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="80" style="--bar-color:#a855f7"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>SAR Preprocessing & Backscatter</span><span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="85" style="--bar-color:#a855f7"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>OpenSARLab / JupyterLab</span><span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75" style="--bar-color:#a855f7"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>MNDWI / NDVI / NDWI Indices</span><span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="88" style="--bar-color:#a855f7"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming & Data -->
+        <div class="skill-category" data-aos>
+          <h3 class="skill-cat-title">
+            <i class="fas fa-code"></i> Programming & Data
+          </h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Python (Spatial Data Processing)</span><span class="skill-pct">78%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="78" style="--bar-color:#06d6a0"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>Raster / Vector Data Processing</span><span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="85" style="--bar-color:#06d6a0"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>LULC Classification & Change Detection</span><span class="skill-pct">82%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="82" style="--bar-color:#06d6a0"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span>GNSS/GPS & Geodesy</span><span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar-track">
+                <div class="skill-bar-fill" data-width="75" style="--bar-color:#06d6a0"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Analysis Methods -->
+        <div class="skill-category" data-aos>
+          <h3 class="skill-cat-title">
+            <i class="fas fa-chart-network"></i> Analysis Methods
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Multi-Criteria GIS Modelling</span>
+            <span class="skill-tag">Analytical Hierarchy Process (AHP)</span>
+            <span class="skill-tag">Photogrammetry</span>
+            <span class="skill-tag">Cartographic Production</span>
+            <span class="skill-tag">Deformation Monitoring</span>
+            <span class="skill-tag">Displacement Time-Series</span>
+            <span class="skill-tag">Hyperspectral Analysis</span>
+            <span class="skill-tag">Urban Change Detection</span>
+            <span class="skill-tag">Spatial Data Management</span>
+            <span class="skill-tag">Datum Transformations</span>
+            <span class="skill-tag">Geoprocessing Workflows</span>
+          </div>
+        </div>
+
+      </div><!-- /skills-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       PROJECTS SECTION
+  ════════════════════════════════════════════════ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// projects & research</span>
+        <h2 class="section-title">My Work</h2>
+        <p class="section-subtitle">
+          Geospatial research projects combining satellite imagery, field surveys, and spatial analysis.
+        </p>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="project-filters" data-aos>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="insar">InSAR</button>
+        <button class="filter-btn" data-filter="sar">SAR</button>
+        <button class="filter-btn" data-filter="gis">GIS</button>
+        <button class="filter-btn" data-filter="remote-sensing">Remote Sensing</button>
+      </div>
+
+      <!-- Project cards grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1: InSAR Reservoir -->
+        <div class="project-card" data-category="insar remote-sensing gis" data-aos>
+          <div class="project-card-header">
+            <div class="project-icon">
+              <i class="fas fa-water"></i>
+            </div>
+            <div class="project-status ongoing">
+              <span class="status-dot"></span> Ongoing
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <h3 class="project-title">
+              Estimating Reservoir Water Level-Induced Deformation Using InSAR
+            </h3>
+            <p class="project-location">
+              <i class="fas fa-map-marker-alt"></i> Mousakelle Reservoir, Sri Lanka · Sep 2025 – Present
+            </p>
+            <p class="project-desc">
+              Investigating surface deformation patterns associated with water level fluctuations using
+              differential InSAR techniques. Processing multi-temporal Sentinel-1 SAR imagery through
+              OpenSARLab to derive displacement time-series and deformation maps, correlated with
+              MNDWI-derived water extent from optical imagery.
+            </p>
+
+            <!-- Outcome highlight -->
+            <div class="project-outcome">
+              <i class="fas fa-bullseye"></i>
+              <strong>Expected outcome:</strong> A correlation model linking reservoir water levels
+              to measurable surface deformation.
+            </div>
+
+            <!-- Tech tags -->
+            <div class="project-tags">
+              <span class="tag tag-insar">InSAR</span>
+              <span class="tag tag-sar">SAR / Sentinel-1</span>
+              <span class="tag">OpenSARLab</span>
+              <span class="tag">Python</span>
+              <span class="tag">ArcGIS Pro</span>
+              <span class="tag">MNDWI</span>
+              <span class="tag">Sentinel-2</span>
+            </div>
+          </div>
+
+          <div class="project-card-footer">
+            <a href="https://github.com/Artyom0519" target="_blank" rel="noopener" class="project-link project-link-gh">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+            <span class="project-gh-label">github.com/Artyom0519</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Urban Expansion SAR -->
+        <div class="project-card" data-category="sar remote-sensing gis" data-aos>
+          <div class="project-card-header">
+            <div class="project-icon" style="--icon-color:#a855f7">
+              <i class="fas fa-city"></i>
+            </div>
+            <div class="project-status completed">
+              <span class="status-dot"></span> Completed
+            </div>
+          </div>
+
+          <div class="project-card-body">
+            <h3 class="project-title">
+              Urban Expansion Monitoring Using SAR Data
+            </h3>
+            <p class="project-location">
+              <i class="fas fa-map-marker-alt"></i> Colombo Metropolitan Area, Sri Lanka · 2025
+            </p>
+            <p class="project-desc">
+              Analyzed recent urbanization trends in the Colombo metropolitan area using multi-temporal
+              Sentinel-1 SAR imagery. Generated RGB color composites from SAR data to visually distinguish
+              built-up area changes over time. Applied backscatter thresholding techniques in SNAP and
+              ArcMap to classify and quantify newly urbanized zones.
+            </p>
+
+            <!-- Tech tags -->
+            <div class="project-tags">
+              <span class="tag tag-sar">SAR / Sentinel-1</span>
+              <span class="tag">SNAP</span>
+              <span class="tag">ArcGIS / ArcMap</span>
+              <span class="tag">RGB Composites</span>
+              <span class="tag">Backscatter Analysis</span>
+              <span class="tag">LULC</span>
+            </div>
+          </div>
+
+          <div class="project-card-footer">
+            <a href="https://github.com/Artyom0519" target="_blank" rel="noopener" class="project-link project-link-gh">
+              <i class="fab fa-github"></i> View on GitHub
+            </a>
+            <span class="project-gh-label">github.com/Artyom0519</span>
+          </div>
+        </div>
+
+        <!-- Placeholder card: call for more projects -->
+        <div class="project-card project-card-add" data-category="all" data-aos>
+          <div class="add-project-inner">
+            <i class="fas fa-plus-circle"></i>
+            <h3>Add Your Next Project</h3>
+            <p>Update <code>index.html</code> to add more project cards as you complete them.</p>
+          </div>
+        </div>
+
+      </div><!-- /projects-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       EXPERIENCE SECTION (Timeline)
+  ════════════════════════════════════════════════ -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// education & experience</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+
+      <div class="timeline">
+
+        <!-- Education -->
+        <div class="timeline-item" data-aos>
+          <div class="timeline-icon edu">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <span class="timeline-type edu-badge">Education</span>
+              <span class="timeline-date">Sep 2022 – 2026 (Expected)</span>
+            </div>
+            <h3 class="timeline-title">BSc in Surveying Sciences</h3>
+            <h4 class="timeline-sub">Specialization: Remote Sensing</h4>
+            <p class="timeline-org">
+              <i class="fas fa-university"></i>
+              Sabaragamuwa University of Sri Lanka
+            </p>
+            <div class="timeline-highlights">
+              <div class="highlight-chip">
+                <i class="fas fa-star"></i> GPA 3.60 / 4.00
+              </div>
+              <div class="highlight-chip">
+                <i class="fas fa-book"></i> Land Surveying · Geodesy · Photogrammetry · GIS
+              </div>
+            </div>
+            <p class="timeline-desc">
+              Comprehensive training in land surveying principles, geodesy, photogrammetry, and GIS analysis.
+              Final-year research focused on InSAR-based surface deformation monitoring of
+              the Mousakelle Reservoir.
+            </p>
+          </div>
+        </div>
+
+        <!-- Volunteer -->
+        <div class="timeline-item" data-aos>
+          <div class="timeline-icon volunteer">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <span class="timeline-type vol-badge">Volunteer</span>
+              <span class="timeline-date">2020 – 2021</span>
+            </div>
+            <h3 class="timeline-title">Documentation Volunteer</h3>
+            <h4 class="timeline-sub">International Medical Health Organization</h4>
+            <ul class="timeline-bullets">
+              <li>Developed structured documentation workflows, demonstrating strong organizational and reporting skills.</li>
+              <li>Coordinated information management processes across international health initiatives.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /timeline -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos>
+        <span class="section-tag">// get in touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">
+          Open to research collaborations, internships, and geospatial opportunities.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info" data-aos>
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <p class="contact-label">Email</p>
+                <a href="mailto:abinaasabi2001@gmail.com" class="contact-value">
+                  abinaasabi2001@gmail.com
+                </a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <p class="contact-label">Phone</p>
+                <a href="tel:+94781047110" class="contact-value">+94 78 104 7110</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <p class="contact-label">Location</p>
+                <span class="contact-value">Sri Lanka</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div class="contact-socials" data-aos>
+            <a href="https://github.com/Artyom0519" target="_blank" rel="noopener" class="social-btn">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/abinaas-jeya-bab522215" target="_blank" rel="noopener" class="social-btn">
+              <i class="fab fa-linkedin-in"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://www.researchgate.net/profile/YOUR-PROFILE" target="_blank" rel="noopener" class="social-btn">
+              <i class="fab fa-researchgate"></i>
+              <span>ResearchGate</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <!-- Replace YOUR_FORM_ID with your Formspree form ID from formspree.io (free) -->
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-aos>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Dr. Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@university.edu" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Research collaboration / Internship / Other" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">
+            Or email directly at
+            <a href="mailto:abinaasabi2001@gmail.com">abinaasabi2001@gmail.com</a>
+          </p>
+          <!-- Success / error messages (shown by JS) -->
+          <div class="form-success" id="formSuccess" style="display:none">
+            <i class="fas fa-check-circle"></i> Message sent! I will get back to you soon.
+          </div>
+          <div class="form-error" id="formError" style="display:none">
+            <i class="fas fa-exclamation-circle"></i> Something went wrong. Please email me directly.
+          </div>
+        </form>
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="year"></span> Jeyabalan Abinaas · Built with
+        <i class="fas fa-heart" style="color:#ff6b6b;"></i> &amp; pure HTML/CSS/JS
+      </p>
+      <p class="footer-right">
+        <a href="#hero">Back to top <i class="fas fa-arrow-up"></i></a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ── Main JavaScript ── -->
+  <script src="js/main.js"></script>
+</body>
+</html>
